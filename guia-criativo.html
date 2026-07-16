@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <title>Guia de Guarda-Roupa — Estilo Criativo · Pétala</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #FDFAF6;
+      color: #3D2B1C;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* ─── CAPA ─── */
+    .capa { background: #2C1A0E; display: flex; min-height: 500px; }
+    .capa-left { width: 52%; padding: 40px 44px 44px; display: flex; flex-direction: column; justify-content: space-between; }
+    .capa-right { width: 48%; overflow: hidden; position: relative; }
+    .capa-right img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; filter: brightness(0.88); }
+    .capa-header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 14px; }
+    .capa-brand { font-family: 'Noto Serif', serif; font-size: 11px; letter-spacing: 5px; text-transform: uppercase; color: rgba(255,255,255,0.5); }
+    .capa-tag { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,0.22); }
+    .capa-title-block { flex: 1; display: flex; align-items: center; }
+    .capa h1 { font-family: 'Noto Serif', serif; font-size: 58px; color: #fff; line-height: 1.0; font-weight: 600; letter-spacing: -0.5px; }
+    .capa h1 em { font-style: italic; color: #8A9E7A; display: block; }
+    .capa-footer { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 20px; }
+    .capa-sub { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.65; margin-bottom: 18px; }
+    .capa-essencia { display: flex; gap: 16px; align-items: center; }
+    .capa-essencia span { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: rgba(138,158,122,0.65); }
+    .capa-essencia-sep { width: 2px; height: 2px; border-radius: 50%; background: rgba(138,158,122,0.3); }
+
+    /* ─── INTRO EMOCIONAL ─── */
+    .intro { padding: 48px 64px 52px; border-bottom: 1px solid #EDE4D8; }
+    .intro-body p { font-family: 'Noto Serif', serif; font-size: 17px; color: #3D2B1C; line-height: 1.8; font-weight: 400; }
+    .intro-body p em { font-style: italic; color: #8A9E7A; }
+    .intro-body .intro-note { margin-top: 20px; padding-top: 20px; border-top: 1px solid #EDE4D8; font-size: 13px; color: #9A8878; line-height: 1.7; font-family: 'DM Sans', sans-serif; font-weight: 400; letter-spacing: 0.01em; }
+
+    /* ─── SEÇÕES GERAIS ─── */
+    section { padding: 64px; border-bottom: 1px solid #EDE4D8; }
+    .section-label { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #8A9E7A; margin-bottom: 8px; font-weight: 600; }
+    .section-title { font-family: 'Noto Serif', serif; font-size: 28px; color: #2C1A0E; margin-bottom: 40px; font-weight: 600; }
+
+    /* ─── PEÇAS ─── */
+    .pecas-cat-title { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #8A9E7A; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #EDE4D8; font-weight: 600; margin-top: 40px; }
+    .pecas-cat-title:first-child { margin-top: 0; }
+
+    /* ─── LOOKS ─── */
+    .looks-intro { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; margin-bottom: 0; }
+    .looks-numero { background: #2C1A0E; border-radius: 12px; padding: 24px 28px; text-align: center; flex-shrink: 0; }
+    .looks-numero-big { font-family: 'Noto Serif', serif; font-size: 52px; color: #8A9E7A; font-weight: 600; line-height: 1; }
+    .looks-numero-label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-top: 6px; }
+    .looks-matrix { display: flex; align-items: center; justify-content: center; gap: 0; background: #F5F0E8; border-radius: 10px; padding: 24px 32px; margin: 32px 0; }
+    .lm-col { text-align: center; flex: 1; }
+    .lm-col-num { font-family: 'Noto Serif', serif; font-size: 34px; color: #2C1A0E; font-weight: 600; line-height: 1; }
+    .lm-col-label { font-size: 12px; color: #7A6050; margin-top: 4px; }
+    .lm-op { font-size: 20px; color: #C0B09A; padding: 0 16px; flex-shrink: 0; }
+    .lm-resultado { flex-shrink: 0; text-align: center; padding-left: 16px; }
+    .lm-resultado-num { font-family: 'Noto Serif', serif; font-size: 34px; color: #7B3F25; font-weight: 600; }
+    .lm-resultado-label { font-size: 12px; color: #7A6050; margin-top: 4px; }
+
+    .looks-divider { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
+    .looks-divider-line { flex: 1; height: 1px; background: #EDE4D8; }
+    .looks-divider-text { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #8A9E7A; white-space: nowrap; }
+
+    .looks-curados-grid { display: flex; flex-direction: column; gap: 48px; }
+    .lc-cards-row { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+    .lc-card { border: 1px solid #EDE4D8; border-radius: 8px; overflow: hidden; background: white; display: grid; grid-template-columns: 420px 1fr; min-height: 240px; }
+    .lc-fotos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px; height: 100%; }
+    .lc-slot { background: #EDE4D8; overflow: hidden; position: relative; }
+    .lc-slot img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .lc-slot-label { display: none; }
+    .lc-body { padding: 20px 24px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+    .lc-nome { font-family: 'Noto Serif', serif; font-size: 17px; color: #2C1A0E; font-style: italic; }
+    .lc-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .lc-tag { font-size: 12px; color: #3D2B1C; background: #F5F0E8; border: 1px solid #E0D5C8; padding: 5px 11px; border-radius: 4px; font-weight: 500; }
+    .lc-tag.calcado { background: #EDE4D8; border-color: #C8B9A8; color: #2C1A0E; }
+    .lc-tag.acessorio { background: rgba(138,158,122,0.18); border-color: rgba(138,158,122,0.4); color: #3A5030; }
+    .lc-ocasiao-title { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #8A9E7A; font-weight: 600; padding-bottom: 12px; border-bottom: 1px solid #EDE4D8; }
+    .lc-dica { font-size: 12px; color: #9A8070; font-style: italic; margin-top: 8px; line-height: 1.5; }
+
+    /* ─── ESTILOS COMPLEMENTARES ─── */
+    .comp-grid { display: flex; flex-direction: column; gap: 24px; }
+    .comp-card { border-left: 3px solid #8A9E7A; padding: 20px 24px; background: #F5F0E8; border-radius: 0 6px 6px 0; }
+    .comp-estilo { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #8A9E7A; margin-bottom: 8px; font-weight: 600; }
+    .comp-desc { font-size: 14px; color: #4A3828; line-height: 1.65; margin-bottom: 14px; }
+    .comp-secao-label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #9A8070; font-weight: 600; margin: 16px 0 8px; }
+    .comp-pecas-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .comp-peca-foto { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .comp-peca-foto img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: top; border-radius: 6px; background: #EDE4D8; }
+    .comp-peca-nome { font-size: 10px; color: #7A6050; text-align: center; line-height: 1.3; }
+    .comp-inspos-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+    .comp-inspo-foto { aspect-ratio: 3/4; border-radius: 6px; overflow: hidden; background: #EDE4D8; }
+    .comp-inspo-foto img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+
+    /* ─── CURADORIA ─── */
+    .curadoria { background: #2C1A0E; padding: 56px 64px; text-align: center; }
+    .curadoria-icon { font-size: 32px; margin-bottom: 20px; }
+    .curadoria h3 { font-family: 'Noto Serif', serif; font-size: 22px; color: #fff; margin-bottom: 16px; font-style: italic; }
+    .curadoria p { font-size: 15px; color: rgba(255,255,255,0.55); line-height: 1.7; max-width: 480px; margin: 0 auto; }
+    .curadoria-regra { margin-top: 32px; display: inline-flex; gap: 12px; align-items: center; background: rgba(138,158,122,0.15); border: 1px solid rgba(138,158,122,0.3); border-radius: 40px; padding: 12px 24px; }
+    .curadoria-regra span { font-size: 14px; color: #8A9E7A; letter-spacing: 1px; }
+
+    /* ─── RODAPÉ ─── */
+    .rodape { padding: 40px 64px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #EDE4D8; }
+    .rodape-brand { font-family: 'Noto Serif', serif; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #2C1A0E; }
+    .rodape-tag { font-size: 11px; color: #8A9E7A; letter-spacing: 2px; text-transform: uppercase; }
+
+    /* ─── MULTI-IMAGE LAYOUT ─── */
+    .peca-item-multi { margin-bottom: 28px; background: #fff; border: 1px solid #EDE4D8; border-radius: 10px; overflow: hidden; }
+    .peca-header-multi { display: flex; align-items: baseline; gap: 10px; padding: 12px 16px 10px; border-bottom: 1px solid #F5EDE0; }
+    .peca-num-badge { font-family: 'Noto Serif', serif; font-size: 11px; color: #8A9E7A; font-weight: 600; flex-shrink: 0; width: 20px; }
+    .peca-nome-multi { font-size: 13px; color: #2C1A0E; font-weight: 600; }
+    .peca-desc-multi { font-size: 11px; color: #A09080; line-height: 1.4; }
+    .peca-fotos-scroll { display: flex; gap: 4px; overflow-x: auto; padding: 8px; scrollbar-width: none; }
+    .peca-fotos-scroll::-webkit-scrollbar { display: none; }
+    .peca-fotos-scroll img { width: 160px; height: 220px; object-fit: cover; object-position: 50% 30%; flex-shrink: 0; border-radius: 5px; display: block; }
+
+    /* ─── PLACEHOLDER DE FOTO (fotos reais pendentes) ─── */
+    .foto-pendente {
+      background: repeating-linear-gradient(45deg, #F5F0E8, #F5F0E8 10px, #EDE4D8 10px, #EDE4D8 20px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #B0988A;
+      font-size: 9px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      text-align: center;
+      line-height: 1.4;
+    }
+    .peca-fotos-scroll .foto-pendente { width: 160px; height: 220px; border-radius: 5px; flex-shrink: 0; }
+    .lc-slot.foto-pendente { width: 100%; height: 100%; }
+    .capa-right .foto-pendente { width: 100%; height: 100%; }
+  </style>
+</head>
+
+  <!-- CAPA -->
+  <div class="capa">
+    <div class="capa-left">
+      <div class="capa-header">
+        <span class="capa-brand">Pétala</span>
+        <span class="capa-tag">Vista-se de Propósito</span>
+      </div>
+      <div class="capa-title-block">
+        <h1>Guarda-Roupa<em>Criativo</em></h1>
+      </div>
+      <div class="capa-footer">
+        <p class="capa-sub">22 peças pensadas para o seu estilo — e só para o seu. Com elas, você monta looks infinitos que combinam com quem você é.</p>
+        <div class="capa-essencia">
+          <span>Autenticidade</span>
+          <div class="capa-essencia-sep"></div>
+          <span>Expressão</span>
+          <div class="capa-essencia-sep"></div>
+          <span>Ousadia</span>
+        </div>
+      </div>
+    </div>
+    <div class="capa-right"><img src="https://i.pinimg.com/736x/c5/ee/0c/c5ee0c0ab21ff32f2547089b7ee38ade.jpg" alt="Guarda-Roupa Criativo" /></div>
+  </div>
+
+  <!-- INTRO EMOCIONAL -->
+  <div class="intro">
+    <div class="intro-body">
+      <p>Quando você se veste de acordo com quem você é, algo muda. Não só no espelho — <em>dentro de você</em>. A ciência chama isso de cognição da vestimenta: a roupa que você escolhe muda como você se sente, como você age e como o mundo te lê.</p>
+      <p class="intro-note">O estilo Criativo não é sobre ser excêntrico por decreto — é sobre trazer personalidade, cor e ousadia para o que você veste, com uma âncora neutra que segura o restante do look. Estampas que conversam, texturas que se misturam e detalhes que assinam sua identidade. Este guia foi feito para te ajudar a montar esse guarda-roupa com autenticidade e propósito.</p>
+    </div>
+  </div>
+
+  <!-- 22 PEÇAS -->
+  <section>
+    <p class="section-label">As peças</p>
+    <h2 class="section-title">Suas 22 peças essenciais</h2>
+
+    <p class="pecas-cat-title">Tops — partes de cima · 7 peças</p>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">01</span>
+        <div>
+          <div class="peca-nome-multi">Camiseta estampada gráfica</div>
+          <div class="peca-desc-multi">A estampa que já é uma declaração antes de você dizer qualquer coisa.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/73/55/fa/7355fa217888bc8bd66a89941fa1628e.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/d8/af/86/d8af86a77b703b61e8d438931a76c68b.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/32/34/97/32349765afd636ebb17da8b7a2bfc2fc.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/ed/30/15/ed30151dc5703e954f3f5ef08b51bec8.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/92/60/19/926019b168a14a18d1eda26e18341f09.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/28/b1/7c/28b17c1432539920da38a1044fa14d2e.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/1f/55/40/1f554069304cb0ce78bc691c9cf5303a.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/2f/fe/72/2ffe72fe76b40f146ba1436c06db1d30.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/14/27/c4/1427c4a2deaf680bb15593c128f7ae82.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/2c/fc/1c/2cfc1c77ffcfb12cc1e4c24ff646f6ce.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/3b/f5/e6/3bf5e6ff53909f8f2ff744989711e32c.jpg" alt="Camiseta estampada gráfica" loading="lazy" /><img src="https://i.pinimg.com/736x/81/b7/24/81b7241acc589360e4dea819f8943a50.jpg" alt="Camiseta estampada gráfica" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">02</span>
+        <div>
+          <div class="peca-nome-multi">Colete</div>
+          <div class="peca-desc-multi">Estrutura com atitude, textura que brilha.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/originals/92/a0/9f/92a09f27412d1b4ae60a21637f4bd52e.png" alt="Colete"><img src="https://i.pinimg.com/736x/91/0d/64/910d64f3e2d6aa723e92057436def03f.jpg" alt="Colete"><img src="https://i.pinimg.com/736x/bd/69/1d/bd691d7cc2dbec079bf65ee50c1ddc75.jpg" alt="Colete"><img src="https://i.pinimg.com/736x/c7/0b/b4/c70bb47a24b820f36b53e7943f10cc7c.jpg" alt="Colete"><img src="https://i.pinimg.com/736x/28/63/39/28633989e8e00f798dec9f1739747e5e.jpg" alt="Colete"><img src="https://i.pinimg.com/736x/f2/43/0d/f2430d8f7d28cdc7d892fd5f74a2bbae.jpg" alt="Colete"><img src="https://i.pinimg.com/736x/7f/35/d2/7f35d2dd65c984cacd577b516cdc2ac0.jpg" alt="Colete"><img src="https://i.pinimg.com/736x/4f/57/bc/4f57bc17c91de027a14a9a9fba077894.jpg" alt="Colete"><img src="https://i.pinimg.com/736x/56/7c/3e/567c3ec882c6fe35e419ebbfd0e1a49c.jpg" alt="Colete"><img src="https://i.pinimg.com/originals/3c/98/3a/3c983ab7879a711bdb3e33be57a151b4.png" alt="Colete"><img src="https://i.pinimg.com/736x/1c/b0/15/1cb015a5f3b6832c2bd7b270fbb77190.jpg" alt="Colete"><img src="https://i.pinimg.com/736x/54/ef/ba/54efba463cdfdcf2422f7184be0711ed.jpg" alt="Colete">
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">03</span>
+        <div>
+          <div class="peca-nome-multi">Camisa listrada</div>
+          <div class="peca-desc-multi">Risca fina que traz estrutura sem perder a leveza.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/81/69/ae/8169ae2e63b5ac15b8b2ab24c8bda3f5.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/d7/c7/9b/d7c79bf81d30448076f0acd15539a8f2.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/b9/37/cc/b937ccf55e14f8065a079c9b38dbb7d5.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/6f/18/ca/6f18cab9b74c9e833489fc8e3fe8a2a1.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/1f/bb/dc/1fbbdc1c0735cdf020d6a698bb82f05e.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/05/3f/ac/053fac794fc8bb81b1f2e5b252623582.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/12/90/3a/12903a7622b733c9b76d4e1b6501ceb2.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/83/69/8e/83698e622fca55deac0802258e1c2343.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/ec/d6/10/ecd6108321fac427ea6916b3746b915d.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/91/4d/c6/914dc6d8c486bfff42b2b70259ba46f7.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/60/1f/1a/601f1addb57f74f59096853611af8b8c.jpg" alt="Camisa listrada" loading="lazy" /><img src="https://i.pinimg.com/736x/85/41/a2/8541a2a40f516656a4fe65d2e4d284f1.jpg" alt="Camisa listrada" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">04</span>
+        <div>
+          <div class="peca-nome-multi">Blusa de tricô</div>
+          <div class="peca-desc-multi">Trama que soma textura sem disputar espaço com o resto do mix.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/71/06/bd/7106bda5e0ee87119f86d8e8e9ff28b8.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/91/cb/6d/91cb6d8db1d4fc6a65f72bcd21929379.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/26/00/c9/2600c93de6bef85a81b487f8b88ecd75.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/41/6c/ed/416cedf6f0c36f76fe5146fb42ecb555.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/50/57/03/5057037545fad7d512fa5609a407ca04.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/fd/b4/74/fdb4740f934a7bfb54d22d279581eed0.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/5c/f3/37/5cf3377756fe80dd7b5542305ff98350.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/71/99/3e/71993efbd249d438680a15d6b0117a7d.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/f9/b4/a6/f9b4a6aff091f8b190c37af0514c4b6f.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/0b/11/9c/0b119c3afd2346b6ccb0152cc44ba577.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/a9/73/85/a97385e19e1bfe0d258f2534602a5989.jpg" alt="Blusa de tricô" loading="lazy" /><img src="https://i.pinimg.com/736x/b0/a7/bf/b0a7bff5273d5377ae4472da83ddd1bc.jpg" alt="Blusa de tricô" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">05</span>
+        <div>
+          <div class="peca-nome-multi">Blusa de recortes assimétricos</div>
+          <div class="peca-desc-multi">Corte que quebra a expectativa do óbvio.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/c5/ea/09/c5ea09197fc694ce6d7319a374d1ac64.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/ba/75/23/ba752308f8f995c05e508c0702b5bc1c.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/b5/9e/b3/b59eb3769fe23e66477701e12f26bc31.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/50/c7/bd/50c7bdd43c49a8a60161608085b56111.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/25/cb/84/25cb84f67cc54fb904e444017c11108a.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/9f/0f/91/9f0f91013d2861725ce7e6dd99618ce9.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/07/01/02/0701028c302e4d4f0a4285628202b434.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/d2/88/11/d2881117642d81aef5e578b056e7bd5b.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/ee/0d/70/ee0d7000cbb816b8bdfc111a3f7c11b4.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/51/13/e9/5113e92f566f5c729691722f9f26d847.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/99/f3/09/99f309e7144634ca6fbd4023509c74c2.jpg" alt="Blusa de recortes assimétricos" loading="lazy" /><img src="https://i.pinimg.com/736x/fe/1c/18/fe1c186436023a407fac128e8ce952cd.jpg" alt="Blusa de recortes assimétricos" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">06</span>
+        <div>
+          <div class="peca-nome-multi">Camiseta branca básica</div>
+          <div class="peca-desc-multi">A tela em branco que deixa qualquer estampa ao lado ser a protagonista.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/b3/02/bf/b302bf34a2d6f73a17648b92b0c61cd7.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/0f/7c/aa/0f7caa6ea310c386ed4930dd3c8a0814.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/c0/41/08/c041083da9525e0ae07efc7cdc7d6ece.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/66/43/b4/6643b44f8cedfebb23b7cbb061e40f8e.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/4b/57/ec/4b57ec4bbfb47f85b494c6f98ef9ec91.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/3d/3b/b0/3d3bb0deaecafa9c553a407691da6322.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/4a/40/33/4a4033dacdc44235022b2541dd76153a.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/45/ad/81/45ad81501fccc076262d9f953c092bf7.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/cf/0d/3f/cf0d3f38c14c22c79ed8028670bfba5d.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/cb/f6/4e/cbf64e3db160d8d7227a277b9fb9ad40.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/39/2c/fc/392cfcb166fd30478ca88f5074e15e70.jpg" alt="Camiseta branca básica" loading="lazy" /><img src="https://i.pinimg.com/736x/1e/58/cc/1e58ccb301e04fa8af471fb8b73d85af.jpg" alt="Camiseta branca básica" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">07</span>
+        <div>
+          <div class="peca-nome-multi">Camiseta básica de algodão</div>
+          <div class="peca-desc-multi">O curinga silencioso que ancora qualquer mix ousado.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/59/83/81/5983815502d8e128dc697abd5d38c59b.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/e6/b0/80/e6b080158f5845220e7f40ccfacf280a.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/5b/3b/e4/5b3be44dd8f53d4d0e79a0bfce127de4.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/c6/01/16/c60116fbbbed0d9f51ef3e1be52171bb.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/74/d2/53/74d25372714586a7b46acdbb1d6acc2d.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/16/e0/ad/16e0adc9ee90495e9dac712364648e51.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/ea/65/9f/ea659fe67b989ef0dc625c11281fc3ce.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/ae/d6/cc/aed6ccb135dc48bc4948f0f5941a6b42.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/ea/82/08/ea820815b0fcec5a995cb22008c6bea4.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/69/50/bc/6950bc32d31c7ffdd1008a4d0ca8fcf6.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/5d/85/51/5d85513d7a958e5cb1fd081b531323ab.jpg" alt="Camiseta básica de algodão" loading="lazy" /><img src="https://i.pinimg.com/736x/d2/15/9f/d2159f993205cd10916416d63a904c36.jpg" alt="Camiseta básica de algodão" loading="lazy" />
+      </div>
+    </div>
+    <p class="pecas-cat-title">Bottoms — partes de baixo · 6 peças</p>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">08</span>
+        <div>
+          <div class="peca-nome-multi">Wide leg</div>
+          <div class="peca-desc-multi">Amplitude que dá o tom do look, com ou sem estampa.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/0d/21/e9/0d21e9fb8e550026c77cddd93302e3c9.jpg" alt="Wide leg"><img src="https://i.pinimg.com/736x/43/ba/a7/43baa796d7517b90b511fd05626a14a2.jpg" alt="Wide leg"><img src="https://i.pinimg.com/736x/76/1d/c7/761dc72f20ef1252ea7595adee7391c2.jpg" alt="Wide leg"><img src="https://i.pinimg.com/736x/55/fe/4c/55fe4c4487b5107d191044f530aec9f4.jpg" alt="Wide leg"><img src="https://i.pinimg.com/736x/f4/2a/39/f42a39fa4953dee62db23fa16a86c84b.jpg" alt="Wide leg"><img src="https://i.pinimg.com/736x/11/9f/a0/119fa0d041a98d65b36de597f60f8886.jpg" alt="Wide leg"><img src="https://i.pinimg.com/736x/86/92/07/869207867217488a59fc10604fda0e7d.jpg" alt="Wide leg"><img src="https://i.pinimg.com/originals/72/cd/12/72cd12963f506b155c5b07fc58d77849.png" alt="Wide leg"><img src="https://i.pinimg.com/736x/b7/42/f3/b742f3c1e89415d9a3ab411dba30f70d.jpg" alt="Wide leg"><img src="https://i.pinimg.com/736x/18/6a/5e/186a5e649ec2656dd75100dc63262070.jpg" alt="Wide leg"><img src="https://i.pinimg.com/736x/d7/4b/0c/d74b0c475a58c9f4f3dacac19873f63f.jpg" alt="Wide leg"><img src="https://i.pinimg.com/originals/43/41/8f/43418fb99b37e89149a9ad8231595176.png" alt="Wide leg">
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">09</span>
+        <div>
+          <div class="peca-nome-multi">Calça bag</div>
+          <div class="peca-desc-multi">Volume que balança e ainda assim tem estrutura.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/e3/b4/6b/e3b46b3f84bd200f1f1884b0ea363ff7.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/aa/3e/5f/aa3e5f3f34cbe12c29476c9163b0d2ff.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/69/9b/55/699b55e20e4c57ec9b63c911e89ccc2d.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/20/0d/f0/200df0c0edc85f78830919aeae45f9a1.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/c4/b3/ac/c4b3ac95fb85bb5bc7da028d2b56c100.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/b6/4d/28/b64d28ef87482debd9e4a92a04ab6e40.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/75/c6/72/75c6720ac80c77f159f95911ccdd11b9.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/6b/b2/4d/6bb24d0fc1d911d9531ab9c7705a17c4.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/c5/7f/89/c57f89c1bb83ba9df97433e774831344.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/54/6b/c0/546bc0963edebd280a0504702ad722a1.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/a6/62/87/a662877866e380bde5c1224c8e9f9e3f.jpg" alt="Calça bag"><img src="https://i.pinimg.com/736x/b6/1d/29/b61d29ef77161e2cbe29c1f765bf1261.jpg" alt="Calça bag">
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">10</span>
+        <div>
+          <div class="peca-nome-multi">Calça estampada</div>
+          <div class="peca-desc-multi">Estampa que dá o tom do look, do leopardo ao xadrez.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/5d/59/37/5d59377a0395be34568e99471724b6ef.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/20/54/44/2054446693451e3c089e7aebafdbb5a2.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/e9/ee/6e/e9ee6eb53d89e6b362acb11f3592b7c3.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/1a/f5/a8/1af5a8d90f3afc17051b29b19c8d4761.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/f1/4b/f3/f14bf30749258ea1835cd551e7bec49e.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/85/92/8f/85928f1e2a07d27a1d954a71e3117535.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/23/45/1e/23451ed3569bc845bcb4453b63bb470d.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/67/95/84/67958457479c7abfea5e6f40e808c59b.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/37/3b/56/373b5624454500fdfdb0660a2bca696e.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/94/5d/57/945d571750d1a82ac94fc2de3000e8a9.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/de/c2/b5/dec2b53861bb3c9a9da1f76a8dcf1e0a.jpg" alt="Calça estampada"><img src="https://i.pinimg.com/736x/e0/b0/f9/e0b0f9f79e2f0d207b2c2130eef25f0d.jpg" alt="Calça estampada">
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">11</span>
+        <div>
+          <div class="peca-nome-multi">Short/bermuda</div>
+          <div class="peca-desc-multi">Da alfaiataria à estampa, a base curta que rende qualquer mix.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/9d/d7/cd/9dd7cdbe41134245c7c7a8bd1cfbc7da.jpg" alt="Short/bermuda"><img src="https://i.pinimg.com/736x/f1/5b/c9/f15bc9e8c5ba961213fd2839e5f56fcc.png" alt="Short/bermuda"><img src="https://i.pinimg.com/736x/f3/d4/29/f3d4295fbd943e2d2512919eb162201f.jpg" alt="Short/bermuda"><img src="https://i.pinimg.com/736x/6a/dc/9a/6adc9a7949186f549515fec95418e65f.jpg" alt="Short/bermuda"><img src="https://i.pinimg.com/originals/54/d0/90/54d090937a21f4cb3282c38ba2feb210.png" alt="Short/bermuda"><img src="https://i.pinimg.com/originals/c8/b0/9f/c8b09f1d63f6a2924a193ec9728b7b97.png" alt="Short/bermuda"><img src="https://i.pinimg.com/originals/a2/44/85/a24485bd694831f40bd73ebdc1cdd850.png" alt="Short/bermuda"><img src="https://i.pinimg.com/736x/8a/24/cc/8a24ccd56203514f722b7a271b734bc3.jpg" alt="Short/bermuda"><img src="https://i.pinimg.com/736x/a7/4e/5d/a74e5d329069ef312f64c5c77b5732e1.jpg" alt="Short/bermuda"><img src="https://i.pinimg.com/736x/bb/40/ba/bb40bab286b10bf9ddd811d4ce3a0aba.jpg" alt="Short/bermuda"><img src="https://i.pinimg.com/736x/51/1f/be/511fbe6a235718e15aac4ab21f11823d.jpg" alt="Short/bermuda"><img src="https://i.pinimg.com/736x/4d/62/30/4d6230f4cd81cabe45b4ff3b0d7a7f95.jpg" alt="Short/bermuda">
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">12</span>
+        <div>
+          <div class="peca-nome-multi">Saia midi</div>
+          <div class="peca-desc-multi">Comprimento clássico, atitude livre pra qualquer mix.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/2d/96/1c/2d961cc56140927c78ff80160ee293b0.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/35/cb/02/35cb02162fe7dc3bb8a8bbea928cf318.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/20/74/5e/20745ecb18af9ca6b677954aafec5494.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/6e/92/9c/6e929c277c4c7a2699df866b4c20e6e9.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/d2/33/f2/d233f2241e6345cbe155d6ed2ca796c7.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/97/bf/72/97bf7286168065d0039aa19c8c1c335f.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/9b/d3/e1/9bd3e14788092337f281f21f393503d0.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/37/3e/79/373e7916626efc1cff8c41df33ed7a59.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/a9/f5/4d/a9f54d2cf41229b689b2bef09b48ed68.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/d5/74/6a/d5746a22a7df648cfb01b28bec4c8754.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/74/5c/31/745c31317caf35a57924aad7830525d1.jpg" alt="Saia midi"><img src="https://i.pinimg.com/736x/47/89/e6/4789e69142b0c5eacfbe8cf5040f0d0f.jpg" alt="Saia midi">
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">13</span>
+        <div>
+          <div class="peca-nome-multi">Calça de linho</div>
+          <div class="peca-desc-multi">Leveza estival que ainda deixa espaço pra cor e estampa em cima.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/de/e5/8f/dee58f4ade60dccea5116af6209237c5.jpg" alt="Calça de linho"><img src="https://i.pinimg.com/originals/ab/3a/08/ab3a08c617ce2df1761b0c172de2ed28.png" alt="Calça de linho"><img src="https://i.pinimg.com/736x/55/a9/7b/55a97bee9f821bf9bd2aca8c16d46e25.jpg" alt="Calça de linho"><img src="https://i.pinimg.com/736x/7c/0d/1d/7c0d1d1b8d87eeabbe56cc27cbab07ba.jpg" alt="Calça de linho"><img src="https://i.pinimg.com/736x/3c/6c/43/3c6c432acf014536a21d539f9b70037a.jpg" alt="Calça de linho"><img src="https://i.pinimg.com/736x/9a/b1/3c/9ab13c084e40e2657c695d724a867a48.jpg" alt="Calça de linho"><img src="https://i.pinimg.com/736x/08/d5/c4/08d5c442d514518907caa81611748fd1.jpg" alt="Calça de linho"><img src="https://i.pinimg.com/736x/4b/88/3a/4b883aad9973b58ac446c9d8cfac4d81.jpg" alt="Calça de linho"><img src="https://i.pinimg.com/736x/14/27/4e/14274ebe1bfc8740dc863896bf99290e.jpg" alt="Calça de linho"><img src="https://i.pinimg.com/736x/20/43/12/204312ad87abd0c6b5dd3d5eb38e6e3b.jpg" alt="Calça de linho"><img src="https://i.pinimg.com/originals/20/f3/b7/20f3b7e14bc8b134ac901956ff1c49ff.png" alt="Calça de linho"><img src="https://i.pinimg.com/736x/16/dc/3b/16dc3b52792893bd1de06e04f6b781fa.jpg" alt="Calça de linho">
+      </div>
+    </div>
+    <p class="pecas-cat-title">Terceiras peças · 4 peças</p>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">14</span>
+        <div>
+          <div class="peca-nome-multi">Jaqueta</div>
+          <div class="peca-desc-multi">Camada de fechamento que dá acabamento a qualquer mix.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/c8/c5/f7/c8c5f78250eea802917bd9d837a225e0.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/95/7e/69/957e697def7fb1da59692f0d56b37166.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/a1/07/82/a1078287005f41a66228e9bbdb3f0f49.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/c0/c4/59/c0c4590a0013605c91e3a9b0c2c14b39.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/b9/d2/cd/b9d2cd534e0c58454a84b3e13b712e1e.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/70/8d/24/708d244ce711dc8f842fd509c639ed21.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/1e/c4/d1/1ec4d1a832f8f86cc8cb1204a3d9b18e.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/95/8a/d3/958ad3cc24c6312eb3e4f96e0966bd43.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/be/14/40/be14404f0c3232eb9f8245b2b7f5dae6.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/6d/90/d2/6d90d224d02f9747f39752fe612e6598.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/a9/9e/89/a99e89e54a7463685af06ffaeded047e.jpg" alt="Jaqueta"><img src="https://i.pinimg.com/736x/f9/fe/93/f9fe9336c5284acceed0291b0be8c229.jpg" alt="Jaqueta">
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">15</span>
+        <div>
+          <div class="peca-nome-multi">Jaqueta jeans</div>
+          <div class="peca-desc-multi">Denim que veste por cima de tudo, do clássico ao trabalhado.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/cb/2f/6b/cb2f6be1e2d64d4e68fecf3c9f215f38.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/6d/19/b7/6d19b72bfbe782ea4fb4a341bf93ba9b.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/f6/b1/7f/f6b17f89b025b1e53a414af36bc555a8.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/63/49/46/6349464f247528f28bb986f41b937d4e.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/7e/78/8f/7e788f0dc4774b7b95be1448fc4c0aa1.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/91/5f/5c/915f5cb54106e432198c15f103d29fc7.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/f2/33/7a/f2337adf13705c03135090c5daeaad4e.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/46/a3/96/46a396fd662abc0af8ce9cfc84569c57.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/54/f4/ac/54f4ac485ad24eda94d70c29f98d56eb.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/4a/91/8b/4a918b776762a6918abb07f8eed76a9c.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/3e/86/f7/3e86f703dc502ec2132dfda0cf6f69b3.jpg" alt="Jaqueta jeans"><img src="https://i.pinimg.com/736x/7d/fd/64/7dfd64b4dc166f0f0a1278fc4d0afea0.jpg" alt="Jaqueta jeans">
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">16</span>
+        <div>
+          <div class="peca-nome-multi">Kimono</div>
+          <div class="peca-desc-multi">A peça que se abre revelando outro padrão por baixo.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/be/85/f1/be85f12142953a420631dfe308ab4cd9.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/cb/d3/49/cbd3495517d3b75ccf014582f2ae60ea.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/9a/56/5f/9a565faed663667eec6d49dd55295fa8.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/d0/8d/b2/d08db27bedd7b4179ccfdc4b3724b439.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/24/12/ab/2412ab7cebc773d007a88b97a237820c.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/0a/01/7e/0a017e8a3d95028bf298a05a2b52a53e.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/f1/15/e5/f115e5763e33ca5424e2cacbd20f0f41.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/82/80/f2/8280f2365dce1abf427bd1b233cf8d26.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/f8/c0/d4/f8c0d4a9c3b387a7cd691d4ea3f908a4.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/96/d1/6c/96d16c126a97c9c29daa45a198b9363d.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/00/31/58/00315882f28411e2c3a652cec916bd63.jpg" alt="Kimono"><img src="https://i.pinimg.com/736x/d4/a9/df/d4a9df746bf8d546247c54681010c922.jpg" alt="Kimono">
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">17</span>
+        <div>
+          <div class="peca-nome-multi">Cardigan oversized</div>
+          <div class="peca-desc-multi">Camada solta que fecha o look com uma pegada despretensiosa.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/79/32/5d/79325dee2276452cdd607144bc12186f.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/cc/e0/2b/cce02ba079262b275a2b6efbbe8e3b68.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/be/4a/60/be4a60ee1bdbbbd75aa4691150524d0a.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/38/ff/75/38ff751c3428c18bca0adf137d9aae02.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/e1/71/77/e17177ab7661be05e3cafde4b7da9e06.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/eb/43/dc/eb43dc0f4b1fccfb22d01a58da23a715.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/da/36/7e/da367ecec67ab1c1e1e6193e1adfbd1f.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/b4/c2/00/b4c200670b19adf7052cb211b5987621.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/87/55/09/87550961559c0b9c272451ac61352536.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/09/b9/f9/09b9f970739d844846ffcb7a76153027.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/14/b0/78/14b07832ee77f00e4582d649fbc1d13a.jpg" alt="Cardigan oversized"><img src="https://i.pinimg.com/736x/e4/54/4e/e4544e2d539579ee52e96339f2bbfd1f.jpg" alt="Cardigan oversized">
+      </div>
+    </div>
+    <p class="pecas-cat-title">Peças únicas · 3 peças</p>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">18</span>
+        <div>
+          <div class="peca-nome-multi">Macacão statement</div>
+          <div class="peca-desc-multi">Uma peça só, com um toque de ousadia no styling.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/7e/1d/69/7e1d690f5c59a4d5decfd8b151de9757.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/4a/7b/ad/4a7badb2007f932e8674ab6e6ef9d812.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/54/8c/a4/548ca4ce676f3c8cefef9cce71ed8d45.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/c5/ee/0c/c5ee0c0ab21ff32f2547089b7ee38ade.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/7f/01/9a/7f019a882fb465c05d8f46fd364b32c1.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/1f/e2/3d/1fe23d4514d9447ecab8e64b93f41b3a.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/8a/ef/84/8aef84219d43a84f40c83ae11bb266ca.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/70/1f/bc/701fbc66f0d8039d87e0081341448964.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/ba/f5/a8/baf5a88b86adb14301f4da101f971ac3.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/4c/12/4c/4c124c7d2d37b0a23042297999882e5f.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/0a/15/52/0a15526b3f58ba2ededd1950303eafa2.jpg" alt="Macacão statement" loading="lazy" /><img src="https://i.pinimg.com/736x/f5/e8/ff/f5e8ffe9e6057b3fdfcfa056bbb8d469.jpg" alt="Macacão statement" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">19</span>
+        <div>
+          <div class="peca-nome-multi">Vestido estampado</div>
+          <div class="peca-desc-multi">Estampa forte que carrega o look sozinha.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/ae/73/9e/ae739e68b6f28354ad3354f361fc535d.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/b4/7e/ed/b47eed21f10dca2f7775c6cf1c231440.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/4b/1e/60/4b1e601b891b366b80d42691ed707c5a.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/57/e9/0a/57e90add88ccc9aed005a7d8fddb1f5d.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/30/82/e3/3082e399b7be3bf20413b143419f2989.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/f2/28/bd/f228bd01cfd24879a86e8b563b0fcd7b.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/cb/86/e1/cb86e153703bc4d322eb479f29418d60.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/76/62/4e/76624eec4ba4516870bc184500d3dd01.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/d6/5b/2f/d65b2fc69d24c872f9f88cb53eefff2a.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/c6/d3/2e/c6d32e53a9294ab7d08d1f307174b3c1.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/50/03/59/500359bef58044789eb373dcf9553964.jpg" alt="Vestido estampado" loading="lazy" /><img src="https://i.pinimg.com/736x/70/dd/4f/70dd4f5879ad94fe4b121a2846f06755.jpg" alt="Vestido estampado" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">20</span>
+        <div>
+          <div class="peca-nome-multi">Vestido acinturado</div>
+          <div class="peca-desc-multi">A cintura marcada que desenha a silhueta com atitude.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/5e/c7/4a/5ec74a78eb1bbdd1a8e33cd0ad69a015.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/c4/86/12/c48612a5e8966a2e3afdc31a57dc286b.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/6d/5a/79/6d5a79531deb6c30669aaf34d2945a4a.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/ff/32/b0/ff32b08d6b259be43a880782a2e79f1e.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/ad/b1/f3/adb1f3f242d2226cd036875fd4a21b0a.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/58/bc/d4/58bcd4edea50e7d75c78712eb02870b3.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/1d/77/1b/1d771b836f00454f1c3134d036ebbb87.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/42/e7/f6/42e7f638332e82ff06a62768cde7ae69.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/00/82/16/0082160ba98aaf726ca98fb12abfd331.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/fc/57/a3/fc57a369c5226113e6adb8293b456502.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/56/3a/f0/563af04de4216da0b8885d7436a843e4.jpg" alt="Vestido acinturado" loading="lazy" /><img src="https://i.pinimg.com/736x/c4/2d/64/c42d641395c3cacce36b6e62221360a9.jpg" alt="Vestido acinturado" loading="lazy" />
+      </div>
+    </div>
+    <p class="pecas-cat-title">Multiplicadores · 2 peças</p>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">21</span>
+        <div>
+          <div class="peca-nome-multi">Bota marcante</div>
+          <div class="peca-desc-multi">Silhueta de impacto que assina o look com atitude, do couro liso à camurça.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/42/36/68/423668b035f7dfa0d541adde1eb96aa2.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/74/17/d4/7417d458a773f27011dd170a5bbfcf47.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/3d/51/9c/3d519cae952cedc18e81029ef8818ca7.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/f3/c9/cb/f3c9cb20bfba809506cf6c8889d0c08a.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/2d/a2/44/2da244a58fd302170418cac3a515c208.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/2b/2b/04/2b2b045d04a658e3fe291d2fda93195e.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/65/f8/1b/65f81bad0ba9eb01763543af20b14a25.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/de/61/fc/de61fcbaba0cd44040fe0598403ecb7f.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/6a/62/0e/6a620ead408423b73ccbe68929ab86be.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/9f/99/1f/9f991fcd1401380e659af36117a560e0.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/9b/be/8e/9bbe8ee6f74b5deeb8cf4603e3ac2bc3.jpg" alt="Bota marcante" loading="lazy" /><img src="https://i.pinimg.com/736x/2d/42/63/2d4263d58ef414729e7a1d42a7444372.jpg" alt="Bota marcante" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">22</span>
+        <div>
+          <div class="peca-nome-multi">Cinto de fivela statement</div>
+          <div class="peca-desc-multi">A fivela vira protagonista e assina a cintura com atitude.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/6e/0e/1d/6e0e1d766e3d4473d708e1a3556db159.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/36/dc/54/36dc54b8b311e4b52c9cfde1820792e8.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/19/ce/a9/19cea9eb731ec2394005d289f52e5406.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/44/5b/f8/445bf89f0e672c6d183b6a3b5a6948b6.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/42/19/73/421973abc8dc540671a52c83583a3cc4.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/78/cf/ba/78cfbaa874378e4285c0ad66a03c75eb.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/54/c0/f0/54c0f0d13e9df92d34fd33cba13c5070.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/a4/c3/82/a4c382575049a45e7c81a0587b2b5623.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/5e/31/9a/5e319ab0796eca517591b5b0385186f3.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/c7/3b/3e/c73b3e0bd737c378f2397e51bbfa75fe.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/66/bf/69/66bf69c496e867e5492efd65d47c9176.jpg" alt="Cinto de fivela statement" loading="lazy" /><img src="https://i.pinimg.com/736x/36/12/61/3612611a12be0afcdf7f4ab35eff7f88.jpg" alt="Cinto de fivela statement" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- MULTIPLICADORES -->
+  <section>
+    <p class="section-label">Multiplicadores</p>
+    <h2 class="section-title">Calçados e acessórios que mudam tudo</h2>
+    <p style="font-size:14px;color:#7A6050;line-height:1.7;margin-bottom:40px;">O mesmo look, um calçado diferente — e você tem uma produção completamente nova. Esses são os itens que multiplicam suas combinações sem precisar de mais roupas.</p>
+
+    <div class="pecas-list">
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">01</span>
+        <div>
+          <div class="peca-nome-multi">Sapatilha</div>
+          <div class="peca-desc-multi">O básico que nunca sai de cena, com um toque de charme.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/fe/fa/4c/fefa4c97c5d65e795088d369a4a6891b.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/fd/d0/c4/fdd0c47472bb1635d690c4f1382f5a35.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/77/46/0d/77460d06610ac158195946cc7028816c.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/b1/51/0c/b1510c839968a7ad448fba5825eb7627.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/69/c9/35/69c93562acaa4194200d693a663aabf0.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/69/01/89/690189cb845b91eb5b6bfdefccb37b3f.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/34/ec/65/34ec651b3d3d9a62a0c9dd5dec21adf6.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/df/91/8f/df918f61ccea43448299e63bb1c1e42c.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/56/74/96/5674964443989173f0d48be9834f63d6.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/39/2c/6f/392c6f1c92fb4af2926f37c8a1e20a2e.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/f2/94/b9/f294b994742453741b34c2e5e3c3bee2.jpg" alt="Sapatilha" loading="lazy" /><img src="https://i.pinimg.com/736x/7c/5f/2c/7c5f2c691d501dcd0f257eaec5494db3.jpg" alt="Sapatilha" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">02</span>
+        <div>
+          <div class="peca-nome-multi">Papete statement</div>
+          <div class="peca-desc-multi">Conforto que não abre mão da atitude.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/0f/57/5b/0f575b5418c8e557dd9d54011206c1d1.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/23/3f/c3/233fc38c235f3469db44933c8bf35a3b.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/b7/21/13/b72113a5bc323fe6cb11946ddb9c962e.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/0d/02/97/0d0297d92ea2d8ef4cc2edd8f2ae9fc3.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/0a/25/83/0a2583bf6e44077eab6b912c26231d07.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/92/51/f6/9251f618c2df618b73c8910a2dcd26f5.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/93/79/f4/9379f443dd9bce99d27eca0c703763b1.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/4e/e1/c4/4ee1c4242ea05219057d4c6ed07613b3.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/72/41/44/724144df5bcf1494f26b5084784b180f.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/56/1a/0d/561a0d28834862aab129273cf5f09049.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/a2/3b/50/a23b5035cf3bcca99438b88f2ab11a9a.jpg" alt="Papete statement" loading="lazy" /><img src="https://i.pinimg.com/736x/ca/fe/08/cafe08415ea2516e36312889ca7b1b9a.jpg" alt="Papete statement" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">03</span>
+        <div>
+          <div class="peca-nome-multi">Tênis branco básico</div>
+          <div class="peca-desc-multi">A âncora neutra que segura qualquer mix ousado.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/e4/0d/5d/e40d5d3d48ae4228c234921fac894c86.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/e5/fc/10/e5fc1024b064ea6c231b0fde1c1a684c.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/04/df/0d/04df0d4241e0bc070f7ba864046d4974.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/92/30/4b/92304b7a9cc80927ac02f096b47c5a58.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/f5/cc/e1/f5cce158866d8c36a54e35a545002725.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/e8/01/8c/e8018cbde095d1041693598b40bce5dd.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/58/03/e7/5803e7238db636fea8ff64c8839098f2.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/64/88/06/64880610798be72a7dcaa1688b1f4552.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/b9/73/45/b97345a88a38a2903ae87de480395ba1.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/4c/ff/c5/4cffc5c706b7ef37a5d7f925ee51f166.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/37/08/15/370815ae04950ec35441cb26d1ab45c5.jpg" alt="Tênis branco básico" loading="lazy" /><img src="https://i.pinimg.com/736x/52/3b/c6/523bc67985923014d7a4ba9f367d868a.jpg" alt="Tênis branco básico" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">04</span>
+        <div>
+          <div class="peca-nome-multi">Bolsa statement</div>
+          <div class="peca-desc-multi">Pequena no tamanho, grande na atitude — assina o look sozinha.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/ca/37/6d/ca376dfbe4342ec407c4e8ee9d4f3f5f.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/7a/cb/42/7acb4248c3768710e6297c4c1a7eb473.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/6f/19/7a/6f197afa08f5f209ffbf9ddd811e13dc.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/6d/35/e6/6d35e6e60b997ff9f3d01324a8409ca4.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/33/ed/d8/33edd8092bad319889ebce87596ded0b.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/65/a2/69/65a2699c8b0b0e1ce5024d314fc2d4a7.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/a7/13/de/a713de2116bf23e6f76c091c0580f502.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/56/d4/ab/56d4ab20e90d7d8018f188f2c815c4ce.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/2d/43/fe/2d43fe2e3b44d87a52cf0d935c3ce212.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/7c/bf/0e/7cbf0ec8a738af6a9f3c169470111487.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/33/80/c4/3380c4bef2bfc09912aab77f82ed47d0.jpg" alt="Bolsa statement" loading="lazy" /><img src="https://i.pinimg.com/736x/dc/60/4a/dc604ae27fa55c386baaa3bec192b874.jpg" alt="Bolsa statement" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">05</span>
+        <div>
+          <div class="peca-nome-multi">Brincos statement</div>
+          <div class="peca-desc-multi">Volume que assina o rosto — de formas geométricas a orgânicas, sempre com presença.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/ba/97/b8/ba97b88f27f900e7e67f85a817873916.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/92/d2/d6/92d2d66090cf6cb8b8c95f5adf1377de.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/8b/cf/c9/8bcfc9db56fecaabdb6376c8edc67bf4.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/38/0c/1b/380c1b9fb1a73281a2b782b838723773.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/ef/37/f3/ef37f3d18a40f2a13b93f2d45335b096.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/6b/cb/40/6bcb40a175cc1a8c3e15eeacd9dfd57f.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/e2/23/ab/e223abb230c809a23e76e91653f12ae3.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/06/4e/37/064e37a8ec61349da12d353fcdabca46.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/20/24/3a/20243a5a812b16b387053513725a30a0.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/fb/be/3b/fbbe3b55aa6a22a81e64d3047e017e3c.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/e3/0d/61/e30d611ee558c63a44e031d3f052c85e.jpg" alt="Brincos statement" loading="lazy" /><img src="https://i.pinimg.com/736x/76/51/6f/76516f39648e77e55760867928a242ff.jpg" alt="Brincos statement" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">06</span>
+        <div>
+          <div class="peca-nome-multi">Colar statement</div>
+          <div class="peca-desc-multi">Sozinho ou em camadas, o colar que vira o centro das atenções.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/7b/d3/8c/7bd38cd05aef8b9f334f261bcf39c6cb.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/59/d0/63/59d063c2a8231d9f64a8ee28cb734bde.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/0d/82/7f/0d827f34fe016050b85e3f4ba8c93883.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/4c/ce/1d/4cce1dcf4a4ddcf900ef969f641e0840.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/8e/f1/a2/8ef1a289e4f2d606139dfdc1cb99fad2.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/02/df/2a/02df2abcf4d7ef2fd9de419e9ecfab0f.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/d3/3c/d0/d33cd0de58e51460764c0ccf4137e4f9.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/3a/56/fc/3a56fc97a8dfe86f9d6ee65e7f28eb03.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/a6/58/f7/a658f78e29ee0f58e1c8e9957dd45886.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/d5/1a/c1/d51ac11fbff0dadf5cab80fca24d679f.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/e1/c8/09/e1c8091942655f5c253d91fb98e17516.jpg" alt="Colar statement" loading="lazy" /><img src="https://i.pinimg.com/736x/a3/fa/10/a3fa1076740f20ed844a8b4d4d8126d9.jpg" alt="Colar statement" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">07</span>
+        <div>
+          <div class="peca-nome-multi">Óculos de sol coloridos</div>
+          <div class="peca-desc-multi">A lente que também é acessório.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/87/0a/54/870a549cb1604fca5d32fafc93c8d17e.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/6f/3c/2d/6f3c2df196a0aed1934f4f3519986d4d.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/ca/93/93/ca93939b7da3d6efd34c0c0810aadadf.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/1e/0d/d3/1e0dd3f93620b0b9837669f7e7e801d6.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/37/cc/14/37cc14551d6458521747603379fdd458.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/76/d7/54/76d75413b0cd5aec8daab50b7bdd0e2d.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/b1/b6/56/b1b656a5c7848406ce8cd14b7b38cef2.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/ab/65/de/ab65de1d7f6dfd35e0c5970f5cef8c19.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/be/47/2e/be472e8d96eccc408fce12c2d072a446.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/3a/a1/73/3aa1731ec95b788302b43749c92e3f26.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/66/74/5d/66745de38b26f8ef193156b30a673d91.jpg" alt="Óculos de sol coloridos" loading="lazy" /><img src="https://i.pinimg.com/736x/41/6a/b2/416ab26d22327efeb293e2b06f5f91c3.jpg" alt="Óculos de sol coloridos" loading="lazy" />
+      </div>
+    </div>
+    <div class="peca-item-multi">
+      <div class="peca-header-multi">
+        <span class="peca-num-badge">08</span>
+        <div>
+          <div class="peca-nome-multi">Acessórios de cabeça</div>
+          <div class="peca-desc-multi">Do boné à bandana, o detalhe que assina o topo do look.</div>
+        </div>
+      </div>
+      <div class="peca-fotos-scroll">
+        <img src="https://i.pinimg.com/736x/7c/f8/34/7cf8341036da33fbccb48d62eaa78d20.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/42/a6/87/42a6877da12b777a0d4f04bd928c1e86.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/aa/af/29/aaaf2947044d254f3f70345220421cb9.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/27/b8/a7/27b8a7b2e5e468df3753a3aa718da300.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/bf/84/2d/bf842d57a909552dc453fe4668dd6627.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/4d/c5/13/4dc5133161400d5b86ad9549fc9fc5d1.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/fe/6d/47/fe6d47614b215da7966b44fe1d86672e.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/c1/0a/e2/c10ae24ecaec4b80ab950bf5f70f51e7.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/fd/fc/95/fdfc95b34dd3a84f91070b6905b449f0.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/10/4d/dc/104ddc672a1d25d2b887abcc0dd43b68.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/fc/95/5a/fc955ad4922a5d75c962c23f565cf37b.jpg" alt="Acessórios de cabeça" loading="lazy" /><img src="https://i.pinimg.com/736x/5e/f4/e0/5ef4e016cc14e891ecbd8235e19ca2d7.jpg" alt="Acessórios de cabeça" loading="lazy" />
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- LOOKS -->
+  <section>
+    <p class="section-label">Os looks</p>
+
+    <div class="looks-intro">
+      <div>
+        <h2 class="section-title" style="margin-bottom:12px;">Com 22 peças, você tem muito mais looks do que imagina</h2>
+        <p style="font-size:14px;color:#7A6050;line-height:1.7;">A matemática do guarda-roupa criativo está a seu favor. Veja a lógica — e depois os looks prontos para usar.</p>
+      </div>
+      <div class="looks-numero">
+        <div class="looks-numero-big">168+</div>
+        <div class="looks-numero-label">combinações</div>
+      </div>
+    </div>
+
+    <div class="looks-matrix">
+      <div class="lm-col">
+        <div class="lm-col-num">6</div>
+        <div class="lm-col-label">bottoms</div>
+      </div>
+      <div class="lm-op">×</div>
+      <div class="lm-col">
+        <div class="lm-col-num">7</div>
+        <div class="lm-col-label">tops</div>
+      </div>
+      <div class="lm-op">×</div>
+      <div class="lm-col">
+        <div class="lm-col-num">4</div>
+        <div class="lm-col-label">calçados</div>
+      </div>
+      <div class="lm-op">=</div>
+      <div class="lm-resultado">
+        <div class="lm-resultado-num">168+</div>
+        <div class="lm-resultado-label">looks possíveis</div>
+      </div>
+    </div>
+
+    <div class="looks-divider">
+      <div class="looks-divider-line"></div>
+      <span class="looks-divider-text">Looks selecionados para você</span>
+      <div class="looks-divider-line"></div>
+    </div>
+
+    <div class="looks-curados-grid">
+
+      <div class="lc-ocasiao-block">
+      <p class="lc-ocasiao-title">Casual — dia a dia</p>
+      <div class="lc-cards-row">
+
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/d8/af/86/d8af86a77b703b61e8d438931a76c68b.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/e9/ee/6e/e9ee6eb53d89e6b362acb11f3592b7c3.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/42/36/68/423668b035f7dfa0d541adde1eb96aa2.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Camiseta estampada e calça estampada</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Camiseta estampada gráfica</span>
+            <span class="lc-tag">Calça estampada</span>
+            <span class="lc-tag calcado">Bota marcante</span>
+          </div>
+          <p class="lc-dica">Um mix de estampa e cor que não pede desculpas.</p>
+        </div>
+      </div>
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/aa/cc/f1/aaccf107772258c2ae557ebb7ed36d97.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/ea/51/a5/ea51a5b2de96866d06fcf101b55d1579.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/98/dd/7e/98dd7e35985a5ff04068a8c994318dbd.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Camiseta branca e short/bermuda</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Camiseta branca básica</span>
+            <span class="lc-tag">Short/bermuda</span>
+            <span class="lc-tag calcado">Tênis branco básico</span>
+          </div>
+          <p class="lc-dica">Camadas descontraídas para o dia a dia.</p>
+        </div>
+      </div>
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/eb/fd/80/ebfd809f26df035a435f6e5f06f8a498.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/55/cf/c4/55cfc47063d4808759edbe21f84fee82.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/99/b1/52/99b1522ac1fc6a0f68cb746d17c96493.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Blusa de tricô e calça bag</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Blusa de tricô</span>
+            <span class="lc-tag">Calça bag</span>
+            <span class="lc-tag calcado">Tênis branco básico</span>
+          </div>
+          <p class="lc-dica">Neutro em cima, volume descontraído embaixo.</p>
+        </div>
+      </div>
+
+      </div>
+      </div>
+      <div class="lc-ocasiao-block">
+      <p class="lc-ocasiao-title">Trabalho — ambientes profissionais</p>
+      <div class="lc-cards-row">
+
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/ff/e1/1d/ffe11dc58ec5887085860acf56fc24f4.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/ba/12/d2/ba12d2c491c59a04ad3495b745354e30.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/17/25/36/17253627462081551e3c4e02727b2eba.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Camisa listrada e calça wide leg</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Camisa listrada</span>
+            <span class="lc-tag">Wide leg</span>
+            <span class="lc-tag calcado">Bota marcante</span>
+          </div>
+          <p class="lc-dica">Listras dão estrutura, ainda descontraído.</p>
+        </div>
+      </div>
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/60/4e/78/604e78f8faa528d4fe75d84206e4f92e.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/60/13/5a/60135aa5651f181b34308af3a7b55e09.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/30/ab/50/30ab50c4c16a2dacf803d9828b60851c.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Recortes assimétricos e saia midi</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Blusa de recortes assimétricos</span>
+            <span class="lc-tag">Saia midi</span>
+            <span class="lc-tag calcado">Sapatilha</span>
+          </div>
+          <p class="lc-dica">Corte moderno encontra comprimento clássico.</p>
+        </div>
+      </div>
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/bd/75/c1/bd75c16346e9ab5a34b27dc35bf7030e.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/33/27/21/3327212c722d417f2871256f379f1c04.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/70/c8/82/70c882d3323bf539969a9366eed48eee.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Cardigan e vestido acinturado</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Cardigan oversized</span>
+            <span class="lc-tag">Vestido acinturado</span>
+            <span class="lc-tag calcado">Sapatilha</span>
+          </div>
+          <p class="lc-dica">Estrutura por cima, silhueta marcada por baixo.</p>
+        </div>
+      </div>
+
+      </div>
+      </div>
+      <div class="lc-ocasiao-block">
+      <p class="lc-ocasiao-title">Fim de semana — lazer e passeio</p>
+      <div class="lc-cards-row">
+
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/be/85/f1/be85f12142953a420631dfe308ab4cd9.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/9d/d7/cd/9dd7cdbe41134245c7c7a8bd1cfbc7da.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/0f/57/5b/0f575b5418c8e557dd9d54011206c1d1.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Kimono e short/bermuda</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Kimono</span>
+            <span class="lc-tag">Short/bermuda</span>
+            <span class="lc-tag calcado">Papete statement</span>
+          </div>
+          <p class="lc-dica">Camadas leves para dias de sol.</p>
+        </div>
+      </div>
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/7e/1d/69/7e1d690f5c59a4d5decfd8b151de9757.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/6e/0e/1d/6e0e1d766e3d4473d708e1a3556db159.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/42/36/68/423668b035f7dfa0d541adde1eb96aa2.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Macacão statement solo</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Macacão statement</span>
+            <span class="lc-tag acessorio">Cinto de fivela statement</span>
+            <span class="lc-tag calcado">Bota marcante</span>
+          </div>
+          <p class="lc-dica">Uma peça só resolve o fim de semana inteiro.</p>
+        </div>
+      </div>
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/14/3c/c9/143cc9270245dafd9cdbbb538947a204.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/ed/92/5a/ed925a160c2daba1a6e1043218dbb101.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/e4/0d/5d/e40d5d3d48ae4228c234921fac894c86.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Colete e calça de linho</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Colete</span>
+            <span class="lc-tag">Calça de linho</span>
+            <span class="lc-tag calcado">Tênis branco básico</span>
+          </div>
+          <p class="lc-dica">Estrutura em cima, leveza embaixo.</p>
+        </div>
+      </div>
+
+      </div>
+      </div>
+      <div class="lc-ocasiao-block">
+      <p class="lc-ocasiao-title">Saídas — eventos e ocasiões especiais</p>
+      <div class="lc-cards-row">
+
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/ca/19/60/ca196022a513ac44ab69748d15a526e5.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/0a/48/b8/0a48b88b74bb163ace008343dd1d2a3d.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/77/46/0d/77460d06610ac158195946cc7028816c.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Vestido estampado</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Vestido estampado</span>
+            <span class="lc-tag acessorio">Brincos statement</span>
+            <span class="lc-tag calcado">Sapatilha</span>
+          </div>
+          <p class="lc-dica">A estampa que vira conversa na festa.</p>
+        </div>
+      </div>
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/5e/c7/4a/5ec74a78eb1bbdd1a8e33cd0ad69a015.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/4d/45/b7/4d45b71449efbd4f63c82cad5b8f14fa.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/3c/39/69/3c396977ce3eece8d313406ab2558721.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Vestido acinturado e acessórios</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Vestido acinturado</span>
+            <span class="lc-tag acessorio">Colar statement</span>
+            <span class="lc-tag calcado">Sapatilha</span>
+          </div>
+          <p class="lc-dica">Cintura marcada com presença total.</p>
+        </div>
+      </div>
+      <div class="lc-card">
+        <div class="lc-fotos">
+          <div class="lc-slot"><img src="https://i.pinimg.com/736x/cb/2f/6b/cb2f6be1e2d64d4e68fecf3c9f215f38.jpg" /><span class="lc-slot-label">Top</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/e6/13/81/e613819f8d7716252e45af11dadd9c9d.jpg" /><span class="lc-slot-label">Bottom</span></div><div class="lc-slot"><img src="https://i.pinimg.com/736x/28/3b/ab/283bab9cece3eb314df17b90736a7c6b.jpg" /><span class="lc-slot-label">Calçado</span></div>
+        </div>
+        <div class="lc-body">
+          <p class="lc-nome">Jaqueta jeans e wide leg</p>
+          <div class="lc-tags">
+            <span class="lc-tag">Jaqueta jeans</span>
+            <span class="lc-tag">Wide leg</span>
+            <span class="lc-tag calcado">Tênis branco básico</span>
+          </div>
+          <p class="lc-dica">Denim estruturado em cima, silhueta solta embaixo.</p>
+        </div>
+      </div>
+
+      </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <p class="section-label">Estilos complementares</p>
+    <h2 class="section-title">Como seus estilos auxiliares entram no look</h2>
+    <p style="font-size:14px;color:#7A6050;line-height:1.7;margin-bottom:40px;">O seu estilo não é uma caixa. Se no diagnóstico você teve estilos auxiliares, eles aparecem nos seus looks naturalmente — com peças que funcionam como ponte entre as essências.</p>
+
+    <div class="comp-grid">
+      <div class="comp-card" data-estilo="esportivo">
+        <p class="comp-estilo">Esportivo</p>
+        <p class="comp-desc">O Esportivo entra como um respiro no look — traz conforto, movimento e uma energia descomplicada que equilibra qualquer estilo mais elaborado. Não precisa ser um look de academia: basta um tênis certo, um moletom como camada ou uma calça confortável para a essência aparecer. Uma peça esportiva bem escolhida moderniza o conjunto inteiro.</p>
+        <p class="comp-secao-label">Peças características</p>
+        <div class="comp-pecas-grid">
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/e4/0d/5d/e40d5d3d48ae4228c234921fac894c86.jpg" /><span class="comp-peca-nome">Tênis branco</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/6d/da/30/6dda30f3136dc7c57d281fd90ec180b1.jpg" /><span class="comp-peca-nome">Sapatos tratorados</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/7b/a5/cd/7ba5cdaef30c23526defe356098257d4.jpg" /><span class="comp-peca-nome">Moletom / hoodie</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/c4/96/cb/c496cb484a52d7b400d40339dc6eaaab.jpg" /><span class="comp-peca-nome">Calça de moletom</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/06/51/b1/0651b1f5810b07a731d78871ac3a9f72.jpg" /><span class="comp-peca-nome">Jaqueta bomber</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/39/f9/a6/39f9a690f48277fff96649db86ce8eff.jpg" /><span class="comp-peca-nome">Bermuda jeans</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/b3/a3/33/b3a3335dddf324b18a043b4aba7240ff.jpg" /><span class="comp-peca-nome">Mochila esportiva</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/a7/fc/15/a7fc156fa636a836682f8c418b17b084.jpg" /><span class="comp-peca-nome">Boné / bucket hat</span></div>
+        </div>
+        <p class="comp-secao-label">Inspirações de look</p>
+        <div class="comp-inspos-grid">
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/c0/3d/d3/c03dd35cb7b23d383826e2ee2027fcd8.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/9e/91/62/9e9162fef23e12f97d92f83eaf4e44ea.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/e7/93/2f/e7932f937547083c01eb664244fa1ccb.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ed/1c/fb/ed1cfb3ec4471b4d9ecdc62dc6f1cc60.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ed/44/ea/ed44ea8be812a32f9b3976caab067e53.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/1b/da/86/1bda866c959f463f764ca16c1a6e3818.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/33/da/63/33da63c500a41579f4dd7a21d86c2467.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/22/60/30/226030197e41016d568e9607fb17fa89.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ee/69/e1/ee69e1c489a09b412d2266d95a0b6e39.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ed/25/0f/ed250f5f7a9a6a823564ce63b4442ebc.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/d8/52/57/d8525723bdb926a36d62285bff9bf1f2.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/52/84/a8/5284a8e8e2773ec6cfa5884102e662ad.jpg" /></div>
+        </div>
+      </div>
+
+      <div class="comp-card" data-estilo="elegante">
+        <p class="comp-estilo">Elegante</p>
+        <p class="comp-desc">O Elegante entra para refinar e dar intenção ao look. Não é sobre formalidade — é sobre escolhas precisas: silhuetas limpas, paleta neutra e um calçado que eleva o conjunto inteiro. O segredo é trocar uma peça por vez: o tênis vira loafer, a calça larga ganha corte de alfaiataria, o básico cede espaço a um decote limpo.</p>
+        <p class="comp-secao-label">Peças características</p>
+        <div class="comp-pecas-grid">
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/43/37/aa/4337aa6bbb0577892e77de883ef2675d.jpg" /><span class="comp-peca-nome">Loafer</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/1c/79/6d/1c796d5be7d1b81fda0ef5865ab87e2b.jpg" /><span class="comp-peca-nome">Calça alfaiataria</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/f1/51/b7/f151b72c6e91bbfb7c4bb9ea6bfaf40c.jpg" /><span class="comp-peca-nome">Blazer estruturado</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/62/1c/f6/621cf65ea611e26f315c6363161cdd19.jpg" /><span class="comp-peca-nome">Camisa de linho</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/74/fa/f0/74faf0d20f0fe5306241c4c3245b9075.jpg" /><span class="comp-peca-nome">Macacão de linho</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/99/22/18/992218dd81400341a4497bb216946fd5.jpg" /><span class="comp-peca-nome">Scarpin / mule</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/cb/d9/d5/cbd9d5164cbd21465a9be84609eb333e.jpg" /><span class="comp-peca-nome">Acessórios delicados</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/eb/6a/e7/eb6ae7bf701948f33b5679ba8dc0c23c.jpg" /><span class="comp-peca-nome">Bolsa estruturada</span></div>
+        </div>
+        <p class="comp-secao-label">Inspirações de look</p>
+        <div class="comp-inspos-grid">
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/c9/ba/16/c9ba16099ed6c15d2e4ca6385e48e866.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/7c/58/7f/7c587fac5579333d34ed54cdccd2f50b.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/35/de/58/35de58584c30b145da55df5f97fcf68f.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/58/ca/bd/58cabd8ad2ce28fbbfc928f85579b76f.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/05/52/d1/0552d19298cad244bbc22edeecbfb880.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/8d/46/25/8d4625b0c18ddf7ddd36dec4d4770b89.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/66/bf/69/66bf69c496e867e5492efd65d47c9176.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/b0/7d/93/b07d9302c35d28d72901d20290325625.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/3d/95/67/3d95671a1bf6b4d46d3f344bb4a81564.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/f5/0e/92/f50e922cafe02864f85dd5f1a41c3354.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/b1/da/79/b1da79162ac417f958d02fca3f77a2fe.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/f6/26/c2/f626c2ed2f45c48171ba270168ae4edd.jpg" /></div>
+        </div>
+      </div>
+
+      <div class="comp-card" data-estilo="tradicional">
+        <p class="comp-estilo">Tradicional</p>
+        <p class="comp-desc">O Tradicional adiciona estrutura, atemporalidade e acabamento ao look. Valoriza peças que duram, cortes clássicos e combinações que nunca envelhecem. Como auxiliar, aparece em itens que trazem credibilidade — uma camisa bem passada, um blazer estruturado, um sapato fechado. O resultado transmite competência sem esforço aparente.</p>
+        <p class="comp-secao-label">Peças características</p>
+        <div class="comp-pecas-grid">
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/e6/ef/6c/e6ef6c7215519fc0b019e51167061344.jpg" alt="Camisa social" /><span class="comp-peca-nome">Camisa social</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/41/c1/ed/41c1ed8e0c53f57cd4c589ad7d03e2d8.jpg" alt="Blazer estruturado" /><span class="comp-peca-nome">Blazer estruturado</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/14/8e/fe/148efeb9f050a921dad47dda704be475.jpg" alt="Calça reta" /><span class="comp-peca-nome">Calça reta</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/d9/2f/6e/d92f6ed1f5086006c6a8bfe747f7cd35.jpg" alt="Saia midi lápis" /><span class="comp-peca-nome">Saia midi lápis</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/4f/ed/5e/4fed5e2e272e9d0580d5025d712010ce.jpg" alt="Mocassim / scarpin" /><span class="comp-peca-nome">Mocassim / scarpin</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/41/63/09/4163098b432a40811a02ad5db9ecf1e2.jpg" alt="Cinto de couro" /><span class="comp-peca-nome">Cinto de couro</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/a3/ad/a1/a3ada1aed878f6a93ee3d8cc9f211219.jpg" alt="Vestido chemise" /><span class="comp-peca-nome">Vestido chemise</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/f9/37/f4/f937f4dcff29208e2c81854db1c0b505.jpg" alt="Relógio clássico" /><span class="comp-peca-nome">Relógio clássico</span></div>
+        </div>
+        <p class="comp-secao-label">Inspirações de look</p>
+        <div class="comp-inspos-grid">
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/1e/6e/77/1e6e779c925ab1ced6e0f83935b14980.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/09/55/88/0955884dfb529908b5154d4e9a91f3ff.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/39/2c/1a/392c1ad18e1530dfbcc81ab9d75d5c40.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/65/a2/69/65a2699c8b0b0e1ce5024d314fc2d4a7.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/b1/36/5f/b1365f45b8110523082dae0f4293f359.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/65/75/4f/65754f6e95e1c17b5570e93094ba5b55.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/01/01/e4/0101e464a0d0bfb8732ecaaa807d6c32.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/f6/26/c2/f626c2ed2f45c48171ba270168ae4edd.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/a4/74/f9/a474f9b6787a69041d1e44d9ec64daff.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/5e/76/15/5e7615f62390d259243023e8d725d737.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ca/ba/cc/cabaccbb92695596a7116861bbcbbbd9.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/00/f0/26/00f0265b15a3781f190d40b701699f3b.jpg" /></div>
+        </div>
+      </div>
+
+      <div class="comp-card" data-estilo="romantico">
+        <p class="comp-estilo">Romântico</p>
+        <p class="comp-desc">O Romântico suaviza o look com feminilidade e leveza — não é sobre ser delicado, é sobre trazer fluidez e intenção poética ao que você veste. Tecidos que se movem, silhuetas que respiram e detalhes que contam algo. Como auxiliar, basta uma peça: um vestido fluido, uma saia que dança, uma blusa com manga bufante. O resto pode ser do seu estilo principal.</p>
+        <p class="comp-secao-label">Peças características</p>
+        <div class="comp-pecas-grid">
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/13/cb/cf/13cbcf2d683098698feab6ff610d3d7b.jpg" /><span class="comp-peca-nome">Vestidos</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/f6/54/d6/f654d60e76a88851dc850cfebffc32f4.jpg" /><span class="comp-peca-nome">Saia midi plissada</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/8b/7a/8a/8b7a8a4d9628a7ae39c9b63fff4886dd.jpg" /><span class="comp-peca-nome">Manga bufante</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/db/5d/46/db5d46eabd373d307070a12f1e7a6702.jpg" /><span class="comp-peca-nome">Cintura marcada</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/03/a0/cc/03a0cc104c8e0009b1d0f48d9c004af1.jpg" /><span class="comp-peca-nome">Saia de tule</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/97/e5/73/97e573e66cbf308a4d656cefcbca45e8.jpg" /><span class="comp-peca-nome">Sapato</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/f0/6e/39/f06e39f9f89ae6d1bbd1f2e23abe16d0.jpg" /><span class="comp-peca-nome">Brinco floral / pérola</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/1a/3c/50/1a3c50966095a5aa8d02ad48953fc578.jpg" /><span class="comp-peca-nome">Linho / chiffon / cetim</span></div>
+        </div>
+        <p class="comp-secao-label">Inspirações de look</p>
+        <div class="comp-inspos-grid">
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/a2/d2/74/a2d27431ad691c3a386c3dec067ff4bd.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/9d/18/04/9d180428fbc7fabfecd8ce3c2b4cc3f3.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/c5/c0/7c/c5c07cbd48281c5d09eb47abf711e38f.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ff/fd/5b/fffd5bf5f7ca7e65d0e520f4faa378a0.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/98/4f/7e/984f7e15177755d0ea1224f2efea0cfc.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/05/ba/7d/05ba7d08756cc3c3b4460f8e4e54133a.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ca/ba/cc/cabaccbb92695596a7116861bbcbbbd9.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/8f/af/2a/8faf2a23ff224af0efcba293f6a0b096.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ca/08/84/ca08848228418df392b7dcac3b62fc6e.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/a0/4a/d0/a04ad02e668552cda36cd0e4362d7363.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/1e/a0/af/1ea0afcffeee871ab4a046e9a909588b.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/94/ab/2c/94ab2c21c0def0a13f23f5949d9e0510.jpg" /></div>
+        </div>
+      </div>
+
+      <div class="comp-card" data-estilo="criativo">
+        <p class="comp-estilo">Criativo</p>
+        <p class="comp-desc">O Criativo traz personalidade, cor e ousadia. Não segue regras — usa-as como ponto de partida para subvertê-las com intenção. Como auxiliar, não precisa dominar o look inteiro: uma estampa marcante, um acessório fora do comum ou um mix inesperado já entrega a essência. O segredo é ter uma âncora neutra para o elemento criativo brilhar sem virar bagunça.</p>
+        <p class="comp-secao-label">Peças características</p>
+        <div class="comp-pecas-grid">
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/66/9f/08/669f0804fedf76a5dcba6e38c3160b45.jpg" /><span class="comp-peca-nome">Estampas marcantes</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/76/be/c4/76bec4d875e080241d4a571ee37a4322.jpg" /><span class="comp-peca-nome">Cores vibrantes</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/44/df/1d/44df1d3fd71ee426922c89fc8c114066.jpg" /><span class="comp-peca-nome">Sobreposições</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/82/52/02/82520291fd123e9f4e6e0433c4c47748.jpg" /><span class="comp-peca-nome">Acessórios únicos</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/72/b9/2d/72b92d40270039ed673bfed2372a7825.jpg" /><span class="comp-peca-nome">Bolsa inusitada</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/c7/1b/31/c71b317283a572580ac513fd39209690.jpg" /><span class="comp-peca-nome">Cortes geométricos</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/ae/f6/93/aef693e8a7d6f8cd59b8f774c6ef5760.jpg" /><span class="comp-peca-nome">Mix inusitados</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/59/df/af/59dfaf1e65fe3438a4e4b9a301849646.jpg" /><span class="comp-peca-nome">Mix de texturas</span></div>
+        </div>
+        <p class="comp-secao-label">Inspirações de look</p>
+        <div class="comp-inspos-grid">
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/05/97/85/05978502b2ab0770610d074d15b4ac12.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ba/7f/b3/ba7fb35bf5dee51a93374bac30bfe4a3.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/5a/30/3e/5a303eacd5714ccf73c451f9874b9d0d.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/bb/2a/50/bb2a5055756576deec5cc40f0a104648.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/82/22/48/82224813f1a0324661b658f62462034e.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ea/96/20/ea9620cb6ac542cdd9d7ffbcaa13666a.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/15/c5/3f/15c53f7975d9a3a73a6af4520d212dda.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/95/eb/a5/95eba55315a191a9ee55b6ec26254cbb.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/45/e1/9d/45e19da506213be10602ce727ca36f38.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/75/0e/83/750e8377c08c5123e77e6444c551f541.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/d7/71/9b/d7719b51c4dc94b8ebb550c095bcd6d9.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/02/5c/8d/025c8de2e219bbdcf22a7215f3bf2659.jpg" /></div>
+        </div>
+      </div>
+
+      <div class="comp-card" data-estilo="moderno">
+        <p class="comp-estilo">Moderno</p>
+        <p class="comp-desc">O Moderno traz contemporaneidade e atitude — está sempre um passo à frente, com silhuetas que têm intenção e peças que chamam atenção pelo design, não pelo excesso. Como auxiliar, aparece em escolhas que quebram o óbvio: uma calça de corte diferente, uma bota statement, um tecido com textura marcante. Menos peças, mais impacto.</p>
+        <p class="comp-secao-label">Peças características</p>
+        <div class="comp-pecas-grid">
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/5f/30/ef/5f30ef25b4534bdb0130e89a171fc42d.jpg" /><span class="comp-peca-nome">Calça wide leg</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/a3/85/f9/a385f97c07cc006a89f6f23b648a1080.jpg" /><span class="comp-peca-nome">Ankle boot / bota statement</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/98/af/ea/98afeab6152d93e138bda1c4eab17650.jpg" /><span class="comp-peca-nome">Couro</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/44/d2/c8/44d2c801049f41995f98cf416b32f4ac.jpg" /><span class="comp-peca-nome">Oversized</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/1c/ea/23/1cea23d525a680ec45879b1ed9a5a03c.jpg" /><span class="comp-peca-nome">Conjuntos</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/b6/c0/8a/b6c08a16cf5a64c15471565e5ee50707.jpg" /><span class="comp-peca-nome">Tênis chunky</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/61/a6/72/61a6722b62c4502d4b0b06911712567a.jpg" /><span class="comp-peca-nome">Maxi joias</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/08/16/71/081671bf5baa750fad361abae20fb879.jpg" /><span class="comp-peca-nome">Trad atualizado</span></div>
+        </div>
+        <p class="comp-secao-label">Inspirações de look</p>
+        <div class="comp-inspos-grid">
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/12/05/3a/12053a5c2e24d0655e04589f3ce63a26.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/f0/c1/f3/f0c1f398e153f11f2f797791fb41448f.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/f2/c0/25/f2c025df0adee07c495ae519d3c984f3.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/8e/cc/e7/8ecce7e0b8909050928456a66a055ee5.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/69/50/3a/69503a88ae0b08fd495a8f975346528e.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/06/fa/45/06fa45e8e6b5fd416c6fbb3614d34e91.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/49/1c/97/491c971071994f2e312f92b8d20e9332.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/b1/da/79/b1da79162ac417f958d02fca3f77a2fe.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/fa/fb/06/fafb0603846f97d097f34a4a7bbf42c2.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/3f/cd/33/3fcd33ddc3b1db0950953f8e417258eb.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/d5/b7/14/d5b714bd3107a85c5460eaf6cb22632b.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/7d/48/65/7d4865b0f0399115609bdf58f1a3bd54.jpg" /></div>
+        </div>
+      </div>
+
+      <div class="comp-card" data-estilo="sensual">
+        <p class="comp-estilo">Sensual</p>
+        <p class="comp-desc">O Sensual traz presença e magnetismo sem precisar gritar. Aparece em tecidos que fluem no corpo, decotes com intenção e calçados que alongam a silhueta. Como auxiliar, uma peça sensual já muda o tom do look inteiro — um vestido slip, uma blusa com decote V, uma saia que segue o corpo. O equilíbrio com o estilo principal é o que faz parecer natural, não forçado.</p>
+        <p class="comp-secao-label">Peças características</p>
+        <div class="comp-pecas-grid">
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/72/86/92/7286927f4570a617c15aadb0d8a40195.jpg" /><span class="comp-peca-nome">Vestido slip</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/09/c0/1b/09c01babb4b482dc2d8bc74228b34861.jpg" /><span class="comp-peca-nome">Decote V</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/b3/6a/35/b36a35fc822e5cb9b9160d57a7eb0b7f.jpg" /><span class="comp-peca-nome">Saia cetim / viscose</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/35/45/6e/35456e01a20aa31fc4886a935cdd078d.jpg" /><span class="comp-peca-nome">Wide leg fluida</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/4f/ed/5e/4fed5e2e272e9d0580d5025d712010ce.jpg" /><span class="comp-peca-nome">Scarpin</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/19/ed/77/19ed77d7b21db462a1af4dd614925e5d.jpg" /><span class="comp-peca-nome">Couro</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/2e/21/81/2e21814643fe26da84982fd9c69e7314.jpg" /><span class="comp-peca-nome">Decotes longos</span></div>
+          <div class="comp-peca-foto"><img src="https://i.pinimg.com/736x/79/c9/df/79c9dfd83b11783cf64cbc8c26c9b71b.jpg" /><span class="comp-peca-nome">Transparência</span></div>
+        </div>
+        <p class="comp-secao-label">Inspirações de look</p>
+        <div class="comp-inspos-grid">
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ec/ef/87/ecef875dd59ee46c096c00a2cefb0ccb.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/b9/f3/ff/b9f3ff13544ea7f976f33be6b6a7ad9c.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/69/50/3a/69503a88ae0b08fd495a8f975346528e.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/92/5a/16/925a16a9c529135cc7ba3a2f1755245e.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/94/58/fd/9458fde99ec347001875ef802a9754fa.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/32/d0/b6/32d0b62f7a54618107cad910da62bed7.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/b0/c4/51/b0c4519ec3616a311af1e0314479cecd.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/ec/94/89/ec94898a7d393ea0fb91cbad717bb11c.jpg" /></div>
+          <div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/3d/2e/e3/3d2ee3fb07887e28c27bff1f6c625b09.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/8a/33/fb/8a33fba6e5fe98f84cfdbe6643d503cb.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/34/fb/95/34fb95fe01e40e3909dec6c28417cb4e.jpg" /></div><div class="comp-inspo-foto"><img src="https://i.pinimg.com/736x/9b/f6/ba/9bf6ba672121892826f809ce89b47ead.jpg" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    (function() {
+      const params = new URLSearchParams(window.location.search);
+      const estilos = params.get('estilos');
+      if (!estilos) return; // sem param → mostra tudo
+      const lista = estilos.toLowerCase().split(',').map(s => s.trim());
+      document.querySelectorAll('.comp-card[data-estilo]').forEach(card => {
+        if (!lista.includes(card.dataset.estilo)) card.style.display = 'none';
+      });
+    })();
+  </script>
+
+  <!-- CURADORIA -->
+  <div class="curadoria">
+    <div class="curadoria-icon">🌿</div>
+    <h3>Entra uma, sai uma</h3>
+    <p>Para manter seu guarda-roupa intencional e sem acúmulo, adote uma regra simples: sempre que uma peça nova entrar, uma peça antiga sai. Isso mantém as 22 peças funcionando e garante que tudo o que está lá é realmente usado.</p>
+    <div class="curadoria-regra">
+      <span>Nova peça entra → peça antiga sai</span>
+    </div>
+  </div>
+
+  <!-- RODAPÉ -->
+  <div class="rodape">
+    <span class="rodape-brand">Pétala</span>
+    <span class="rodape-tag">Vista-se de Propósito</span>
+  </div>
+
+</body>
+</html>
