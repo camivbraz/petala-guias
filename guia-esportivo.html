@@ -8,12 +8,18 @@
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
+    html { overflow-x: hidden; }
     body {
       font-family: 'DM Sans', sans-serif;
       background: #FDFAF6;
       color: #3D2B1C;
-      max-width: 800px;
-      margin: 0 auto;
+      overflow-x: hidden;
+    }
+
+    /* documento inteiro usa a largura total da tela, sem coluna central */
+    .intro, section, .curadoria, .rodape {
+      padding-left: 64px;
+      padding-right: 64px;
     }
 
     /* ─── CAPA ─── */
@@ -110,7 +116,8 @@
 
     /* ─── INTRO EMOCIONAL ─── */
     .intro {
-      padding: 48px 64px 52px;
+      padding-top: 48px;
+      padding-bottom: 52px;
       border-bottom: 1px solid #EDE4D8;
     }
     .intro-body p {
@@ -138,7 +145,8 @@
 
     /* ─── SEÇÕES GERAIS ─── */
     section {
-      padding: 64px;
+      padding-top: 64px;
+      padding-bottom: 64px;
       border-bottom: 1px solid #EDE4D8;
     }
     .section-label {
@@ -365,8 +373,8 @@
       overflow: hidden;
       background: white;
       display: grid;
-      grid-template-columns: 420px 1fr;
-      min-height: 240px;
+      grid-template-columns: minmax(420px, 58%) 1fr;
+      min-height: 320px;
     }
     .lc-fotos {
       display: grid;
@@ -383,7 +391,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: top;
+      object-position: bottom;
     }
     .lc-slot-label { display: none; }
     .lc-body {
@@ -575,7 +583,7 @@
       width: 100%;
       aspect-ratio: 3/4;
       object-fit: cover;
-      object-position: top;
+      object-position: bottom;
       border-radius: 6px;
       background: #EDE4D8;
     }
@@ -606,7 +614,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center;
+      object-position: center bottom;
     }
     .comp-looks {
       display: flex;
@@ -624,7 +632,8 @@
     /* ─── CURADORIA ─── */
     .curadoria {
       background: #2C1A0E;
-      padding: 56px 64px;
+      padding-top: 56px;
+      padding-bottom: 56px;
       text-align: center;
     }
     .curadoria-icon {
@@ -663,7 +672,8 @@
 
     /* ─── RODAPÉ ─── */
     .rodape {
-      padding: 40px 64px;
+      padding-top: 40px;
+      padding-bottom: 40px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -720,18 +730,38 @@
       display: flex;
       gap: 4px;
       overflow-x: auto;
-      padding: 8px;
+      padding: 48px 8px;
       scrollbar-width: none;
     }
     .peca-fotos-scroll::-webkit-scrollbar { display: none; }
     .peca-fotos-scroll img {
-      width: 160px;
-      height: 220px;
+      width: 240px;
+      height: 330px;
       object-fit: cover;
-      object-position: 50% 30%;
+      object-position: 50% 100%;
       flex-shrink: 0;
       border-radius: 5px;
       display: block;
+      position: relative;
+      transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+      will-change: transform;
+    }
+
+    /* ─── MOBILE ─── */
+    @media (max-width: 680px) {
+      .intro, section, .curadoria, .rodape { padding-left: 12px; padding-right: 12px; }
+
+      .capa { flex-direction: column; min-height: auto; }
+      .capa-left, .capa-right { width: 100%; }
+      .capa-right { height: 320px; }
+      .capa-left { padding: 28px 20px 32px; }
+      .capa h1 { font-size: 38px; }
+
+      .lc-card { grid-template-columns: 1fr; }
+      .lc-fotos { height: 200px; }
+
+      .comp-pecas-grid, .comp-inspos-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      .comp-peca-nome { font-size: 13px; }
     }
 
   </style>
@@ -2403,6 +2433,50 @@
     <span class="rodape-brand">Pétala</span>
     <span class="rodape-tag">Vista-se de Propósito</span>
   </div>
+
+  <script>
+    (function() {
+      const MIN_SCALE = 0.85;
+      const MAX_SCALE = 1.25;
+
+      function updateScales(container) {
+        const rect = container.getBoundingClientRect();
+        const center = rect.left + rect.width / 2;
+        const items = container.querySelectorAll('img, .foto-pendente');
+        items.forEach(item => {
+          const r = item.getBoundingClientRect();
+          const itemCenter = r.left + r.width / 2;
+          const dist = Math.abs(itemCenter - center);
+          const maxDist = rect.width / 2 + r.width / 2;
+          const ratio = Math.min(dist / maxDist, 1);
+          const scale = MAX_SCALE - ratio * (MAX_SCALE - MIN_SCALE);
+          item.style.transform = `scale(${scale.toFixed(3)})`;
+          item.style.zIndex = Math.round(scale * 10);
+          item.style.boxShadow = scale > 1.1
+            ? `0 ${Math.round((scale - 1) * 80)}px ${Math.round((scale - 1) * 160)}px rgba(44,26,14,${((scale - 1) * 1.2).toFixed(2)})`
+            : 'none';
+        });
+      }
+
+      const containers = document.querySelectorAll('.peca-fotos-scroll');
+      const tickingMap = new WeakMap();
+
+      containers.forEach(container => {
+        updateScales(container);
+        container.addEventListener('scroll', () => {
+          if (tickingMap.get(container)) return;
+          tickingMap.set(container, true);
+          window.requestAnimationFrame(() => {
+            updateScales(container);
+            tickingMap.set(container, false);
+          });
+        }, { passive: true });
+      });
+
+      window.addEventListener('load', () => containers.forEach(updateScales));
+      window.addEventListener('resize', () => containers.forEach(updateScales));
+    })();
+  </script>
 
 </body>
 </html>
